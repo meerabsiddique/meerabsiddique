@@ -1,10 +1,5 @@
 <p align="center">
-Hi, I'm Meerab 
-
-![My GIF](kol.gif)
-</p>
-<p align="center">
-  <img src="kol.gif" width="400">
+Hi, I'm Meerab <img src="kol.gif" width="25" height="25" />
 </p>
 BS Computer Science Student at FAST-NUCES Lahore
 
