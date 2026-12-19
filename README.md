@@ -1,4 +1,4 @@
-<p >
+<p align="center" >
 Hi, I'm Meerab <img src="kol.gif" width="55" height="55" />
 </p>
 BS Computer Science Student
