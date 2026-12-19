@@ -1,5 +1,6 @@
 <p align="center">
-Hi, I'm Meerab![My GIF](kol.gif)
+Hi, I'm Meerab!
+  [My GIF](kol.gif)
 </p>
 
 BS Computer Science Student at FAST-NUCES Lahore
